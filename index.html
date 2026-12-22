@@ -20,17 +20,22 @@ layout: default
 
 <hr>
 
-<h2 id="projects">projects</h2>
+<div class="section-head">
+  <h2 id="projects">projects</h2>
+  <a class="see-all no-print" href="{{ '/projects/' | relative_url }}">see all [p] &rarr;</a>
+</div>
 <ul>
   {% for project in site.data.projects limit:3 %}
   <li><a class="mono" href="{{ project.url }}">{{ project.name }}</a> <span class="mono">//</span> {{ project.claim }}</li>
   {% endfor %}
 </ul>
-<p class="no-print"><a class="see-all" href="{{ '/projects/' | relative_url }}">see all projects [p] &rarr;</a></p>
 
 <hr>
 
-<h2 id="blogs">technical blogs</h2>
+<div class="section-head">
+  <h2 id="blogs">technical blogs</h2>
+  <a class="see-all no-print" href="{{ '/blogs/' | relative_url }}">see all [b] &rarr;</a>
+</div>
 {% if site.posts.size > 0 %}
 <table class="memo-list">
   <thead>
@@ -53,7 +58,6 @@ layout: default
 {% else %}
 <p class="meta">No technical blogs published yet.</p>
 {% endif %}
-<p class="no-print"><a class="see-all" href="{{ '/blogs/' | relative_url }}">see all technical blogs [b] &rarr;</a></p>
 
 <hr>
 
