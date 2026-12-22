@@ -1,5 +1,5 @@
 *, *::before, *::after { box-sizing: border-box; }
-html { font-size: 120%; }
+html { font-size: 110%; }
 
 body {
   max-width: 42.5rem;
