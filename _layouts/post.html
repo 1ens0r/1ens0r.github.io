@@ -1,0 +1,51 @@
+---
+layout: default
+---
+<article>
+  <p class="meta no-print"><a href="{{ '/' | relative_url }}">&larr; [h] back to index</a></p>
+
+  <p class="meta">
+    {%- if page.memo_id %}{{ page.memo_id }} &middot; {% endif -%}
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
+    {%- if page.tags and page.tags.size > 0 %} &middot; tags: {{ page.tags | join: ", " }}{% endif -%}
+  </p>
+
+  <h1>{{ page.title }}</h1>
+
+  {% if page.subtitle %}
+  <p class="abstract">{{ page.subtitle }}</p>
+  {% endif %}
+  {% if page.abstract %}
+  <p class="abstract"><strong>Abstract.</strong> {{ page.abstract }}</p>
+  {% endif %}
+  {% if page.proof_of_life %}
+  <pre class="proof-of-life">{{ page.proof_of_life | strip }}</pre>
+  {% endif %}
+
+  {{ content }}
+
+  {% if page.errata and page.errata.size > 0 %}
+  <hr>
+  <section class="errata">
+    <h2>Errata</h2>
+    {% if page.errata.first %}
+    <ul>
+      {% for item in page.errata %}
+      <li>{{ item }}</li>
+      {% endfor %}
+    </ul>
+    {% else %}
+    <p>{{ page.errata }}</p>
+    {% endif %}
+  </section>
+  {% endif %}
+
+  <hr class="no-print">
+  {% if page.previous.url or page.next.url %}
+  <div class="post-nav mono no-print">
+    {% if page.previous.url %}<a href="{{ page.previous.url | relative_url }}">&larr; {{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
+    {% if page.next.url %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} &rarr;</a>{% endif %}
+  </div>
+  {% endif %}
+  <p class="meta no-print"><a href="{{ '/' | relative_url }}">&larr; [h] back to index</a></p>
+</article>

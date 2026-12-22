@@ -1,0 +1,57 @@
+---
+layout: default
+---
+<h1>Raghavapriyan Saravanapriyan <span class="mono">(1ens0r)</span></h1>
+<p>I code sometimes. B.Tech CSE, VIT Vellore &middot; AI/ML, LLMs &amp; low-level systems.</p>
+<p class="meta">
+  <a href="https://github.com/1ens0r">github</a> &middot;
+  <a href="https://x.com/RaghavapriyanS">x</a> &middot;
+  <a href="https://linkedin.com/in/raghavapriyan">linkedin</a> &middot;
+  <a href="mailto:s.raghavapriyan@gmail.com">email</a> &middot;
+  <a href="{{ '/feed.xml' | relative_url }}">feed.xml</a>
+</p>
+
+<hr>
+
+<h2 id="projects">projects</h2>
+<ul>
+  <li><a class="mono" href="https://github.com/1ens0r/picograd">picograd</a> <span class="mono">//</span> a tiny scalar-based autograd engine in pure Python (~110 lines)</li>
+  <li><a class="mono" href="https://github.com/1ens0r/picogpt">picogpt</a> <span class="mono">//</span> GPT-2 implementation and char-level baseline from scratch</li>
+  <li><a class="mono" href="https://github.com/1ens0r/papers">papers</a> <span class="mono">//</span> paper implementations and reproduction notes</li>
+  <li><a class="mono" href="https://github.com/1ens0r/doomscroll">doomscroll</a> <span class="mono">//</span> a self-evolving recommender engine designed to keep you scrolling</li>
+</ul>
+
+<hr>
+
+<h2 id="memos">technical memos</h2>
+{% if site.posts.size > 0 %}
+<table class="memo-list">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>DATE</th>
+      <th>TITLE</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for post in site.posts %}
+    <tr>
+      <td class="nowrap">{{ post.memo_id | default: "--" }}</td>
+      <td class="nowrap">{{ post.date | date: "%Y-%m-%d" }}</td>
+      <td><a href="{{ post.url | relative_url }}">{{ post.title }}</a></td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p class="meta">No memos published yet.</p>
+{% endif %}
+
+<hr>
+
+<h2>misc unsorted</h2>
+<ul>
+  <li>Allergic to 500-pound websites and client-side hydration for static text.</li>
+  <li>0 JS, 0 frameworks, 0 webfonts, 0 trackers. Prints cleanly via <code>@media print</code>.</li>
+  <li>Built with plain Jekyll and one static CSS file (<a href="{{ '/colophon/' | relative_url }}">colophon</a>).</li>
+</ul>
