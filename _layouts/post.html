@@ -10,7 +10,7 @@ layout: default
     {%- if page.tags and page.tags.size > 0 %} &middot; tags: {{ page.tags | join: ", " }}{% endif -%}
   </p>
 
-  <h1>{{ page.title }}</h1>
+  <h1>{{ page.title | escape }}</h1>
 
   {% if page.subtitle %}
   <p class="abstract">{{ page.subtitle }}</p>
@@ -19,7 +19,7 @@ layout: default
   <p class="abstract"><strong>Abstract.</strong> {{ page.abstract }}</p>
   {% endif %}
   {% if page.proof_of_life %}
-  <pre class="proof-of-life">{{ page.proof_of_life | strip }}</pre>
+  <pre class="proof-of-life">{{ page.proof_of_life | strip | escape }}</pre>
   {% endif %}
 
   {{ content }}
@@ -43,8 +43,8 @@ layout: default
   <hr class="no-print">
   {% if page.previous.url or page.next.url %}
   <div class="post-nav mono no-print">
-    {% if page.previous.url %}<a href="{{ page.previous.url | relative_url }}">&larr; {{ page.previous.title }}</a>{% else %}<span></span>{% endif %}
-    {% if page.next.url %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title }} &rarr;</a>{% endif %}
+    {% if page.previous.url %}<a href="{{ page.previous.url | relative_url }}">&larr; {{ page.previous.title | escape }}</a>{% else %}<span></span>{% endif %}
+    {% if page.next.url %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title | escape }} &rarr;</a>{% endif %}
   </div>
   {% endif %}
   <p class="meta no-print"><a href="{{ '/' | relative_url }}">&larr; [h] back to index</a></p>
