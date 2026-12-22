@@ -1,0 +1,28 @@
+---
+layout: default
+---
+<article>
+  <p class="meta no-print"><a href="{{ '/' | relative_url }}">&larr; [h] back to index</a> &middot; <a href="{{ '/notes/' | relative_url }}">[n] all notes</a></p>
+
+  <p class="meta">
+    <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
+    {%- if page.tags and page.tags.size > 0 %} &middot; tags: {{ page.tags | join: ", " }}{% endif -%}
+  </p>
+
+  <h1>{{ page.title | escape }}</h1>
+
+  {% if page.subtitle %}
+  <p class="abstract">{{ page.subtitle }}</p>
+  {% endif %}
+
+  {{ content }}
+
+  <hr class="no-print">
+  {% if page.previous.url or page.next.url %}
+  <div class="post-nav mono no-print">
+    {% if page.previous.url %}<a href="{{ page.previous.url | relative_url }}">&larr; {{ page.previous.title | escape }}</a>{% else %}<span></span>{% endif %}
+    {% if page.next.url %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title | escape }} &rarr;</a>{% endif %}
+  </div>
+  {% endif %}
+  <p class="meta no-print"><a href="{{ '/' | relative_url }}">&larr; [h] back to index</a> &middot; <a href="{{ '/notes/' | relative_url }}">[n] all notes</a></p>
+</article>

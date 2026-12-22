@@ -1,0 +1,32 @@
+---
+layout: default
+title: notes
+---
+<p class="meta no-print"><a href="{{ '/' | relative_url }}">&larr; [h] back to index</a></p>
+
+{% assign sorted_notes = site.notes | sort: "date" | reverse %}
+<h1>notes</h1>
+<p class="meta">Chill blog posts, casual thoughts, and loose writeups ({{ sorted_notes.size }}).</p>
+
+<hr>
+
+{% if sorted_notes.size > 0 %}
+<table class="memo-list">
+  <thead>
+    <tr>
+      <th>DATE</th>
+      <th>TITLE</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for note in sorted_notes %}
+    <tr>
+      <td class="nowrap">{{ note.date | date: "%Y-%m-%d" }}</td>
+      <td><a href="{{ note.url | relative_url }}">{{ note.title | escape }}</a></td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p class="meta">No notes published yet.</p>
+{% endif %}

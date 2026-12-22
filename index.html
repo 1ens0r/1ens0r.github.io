@@ -67,6 +67,34 @@ layout: default
 
 <hr>
 
+<div class="section-head">
+  <h2 id="notes">notes</h2>
+  <a class="see-all no-print" href="{{ '/notes/' | relative_url }}">see all [n] &rarr;</a>
+</div>
+{% assign sorted_notes = site.notes | sort: "date" | reverse %}
+{% if sorted_notes.size > 0 %}
+<table class="memo-list">
+  <thead>
+    <tr>
+      <th>DATE</th>
+      <th>TITLE</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for note in sorted_notes limit:3 %}
+    <tr>
+      <td class="nowrap">{{ note.date | date: "%Y-%m-%d" }}</td>
+      <td><a href="{{ note.url | relative_url }}">{{ note.title | escape }}</a></td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p class="meta">No notes published yet.</p>
+{% endif %}
+
+<hr>
+
 <h2>misc unsorted</h2>
 {% capture misc %}{% include misc.md %}{% endcapture %}
 {{ misc | markdownify }}
