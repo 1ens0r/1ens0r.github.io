@@ -62,11 +62,8 @@ layout: default
 <hr>
 
 <h2>misc unsorted</h2>
-<ul>
-  <li>Allergic to 500-pound websites and client-side hydration for static text.</li>
-  <li>0 frameworks, 0 webfonts, 0 trackers (only tiny inline JS for <code>[h/p/b/n/c/t]</code> keyboard shortcuts, dark mode toggle, and the IST clock). Prints cleanly via <code>@media print</code>.</li>
-  <li>Built with plain Jekyll and one static CSS file (<a href="{{ '/colophon/' | relative_url }}">colophon</a>).</li>
-</ul>
+{% capture misc %}{% include misc.md %}{% endcapture %}
+{{ misc | markdownify }}
 
 <script>
 (function () {
