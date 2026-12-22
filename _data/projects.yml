@@ -1,6 +1,6 @@
 - name: picograd
   url: https://github.com/1ens0r/picograd
-  claim: a tiny scalar-based autograd engine in pure Python (~110 lines)
+  claim: a tiny scalar-based autograd engine in pure Python (82 lines)
 - name: picogpt
   url: https://github.com/1ens0r/picogpt
   claim: GPT-2 implementation and char-level baseline from scratch

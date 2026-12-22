@@ -1,1 +1,1 @@
-I'm a 19yo and i enjoy working on LLM pretraining, tokenizers, PyTorch/C++, and low-level systems. I love building things from scratch (even though ai has replaced most of the coding part, still its fun xD), reproducing papers, and writing up about what i feel most intrigued about :)
+I'm 19, i enjoy working on LLM pretraining, tokenizers, PyTorch/C++, and low-level systems. I love building things from scratch (even though ai has replaced most of the coding part, still its fun xD), reproducing papers, and writing up on what i feel most intrigued about :)
