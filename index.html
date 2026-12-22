@@ -1,7 +1,13 @@
 ---
 layout: default
 ---
-<h1>Raghavapriyan Saravanapriyan <span class="mono">(1ens0r)</span></h1>
+<div class="profile">
+  <img class="avatar" src="{{ '/assets/avatar.jpg' | relative_url }}" alt="Raghavapriyan Saravanapriyan" width="76" height="76">
+  <div>
+    <h1>Raghavapriyan Saravanapriyan <span class="mono">(1ens0r)</span></h1>
+    <p class="meta">Chennai, IN &middot; <span id="ist-clock">UTC+05:30</span></p>
+  </div>
+</div>
 <p>I code sometimes. B.Tech CSE, VIT Vellore &middot; AI/ML, LLMs &amp; low-level systems.</p>
 <p class="meta">
   <a href="https://github.com/1ens0r">github</a> &middot;
@@ -52,6 +58,17 @@ layout: default
 <h2>misc unsorted</h2>
 <ul>
   <li>Allergic to 500-pound websites and client-side hydration for static text.</li>
-  <li>0 JS, 0 frameworks, 0 webfonts, 0 trackers. Prints cleanly via <code>@media print</code>.</li>
+  <li>0 frameworks, 0 webfonts, 0 trackers (only ~6 lines of inline JS for the IST clock; posts ship 0 JS). Prints cleanly via <code>@media print</code>.</li>
   <li>Built with plain Jekyll and one static CSS file (<a href="{{ '/colophon/' | relative_url }}">colophon</a>).</li>
 </ul>
+
+<script>
+(function () {
+  var el = document.getElementById("ist-clock");
+  if (!el || typeof Intl === "undefined" || !Intl.DateTimeFormat) return;
+  var fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
+  function tick() { el.textContent = fmt.format(new Date()) + " IST"; }
+  tick();
+  setInterval(tick, 1000);
+})();
+</script>

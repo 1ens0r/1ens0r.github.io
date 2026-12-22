@@ -12,9 +12,9 @@ permalink: /colophon/
 - Typography: system serif (`Georgia`) for prose and system monospace for code, tables, navigation, and metadata.
 - Palette: `#ffffff` background, `#111111` ink, default browser hyperlink blue (`#0000ee`) and visited purple (`#551a8b`). Light mode only.
 
-## zero-js note
+## minimal-js note
 
-This site ships zero JavaScript: no client-side router, no syntax highlighter scripts, no analytics, no cookies, and no external webfont downloads. Every page is plain static HTML that renders identically in modern browsers, text browsers (`lynx`, `w3m`), RSS readers, and `Ctrl+P` PDF prints.
+Posts, notes, and this colophon ship zero JavaScript. The only script on the site is a ~6-line inline IST clock on the index page (which falls back statically to `UTC+05:30` without JS). There are no client-side frameworks, no syntax highlighter scripts, no analytics, no cookies, and no external webfont downloads. Every page works in text browsers (`lynx`, `w3m`), RSS readers, and `Ctrl+P` PDF prints.
 
 ## philosophy
 
