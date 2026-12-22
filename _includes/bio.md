@@ -1,0 +1,1 @@
+I'm Raghavapriyan Saravanapriyan (aka **1ens0r**), based in Chennai, IN. I work on LLMs, deep learning research, PyTorch/C++, and low-level systems — building things from scratch, reproducing papers, and writing up what worked and what broke.
