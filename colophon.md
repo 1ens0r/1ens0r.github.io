@@ -14,7 +14,7 @@ permalink: /colophon/
 
 ## minimal-js note
 
-The only JavaScript on the site is two tiny inline snippets (~15 lines total): single-key navigation shortcuts (`h`, `p`, `m`, `n`, `c`) and a live IST clock on the index page (which falls back statically to `UTC+05:30` without JS). There are no frameworks, no external scripts, no analytics, no cookies, and no webfont downloads. Every page works without JS in text browsers (`lynx`, `w3m`), RSS readers, and `Ctrl+P` PDF prints.
+The only JavaScript on the site is two tiny inline snippets (~15 lines total): single-key navigation shortcuts (`h`, `p`, `b`, `n`, `c`) and a live IST clock on the index page (which falls back statically to `UTC+05:30` without JS). There are no frameworks, no external scripts, no analytics, no cookies, and no webfont downloads. Every page works without JS in text browsers (`lynx`, `w3m`), RSS readers, and `Ctrl+P` PDF prints.
 
 ## philosophy
 

@@ -1,0 +1,33 @@
+---
+layout: default
+title: technical blogs
+---
+<p class="meta no-print"><a href="{{ '/' | relative_url }}">&larr; [h] back to index</a></p>
+
+<h1>technical blogs</h1>
+<p class="meta">Complete archive of technical writeups ({{ site.posts.size }}).</p>
+
+<hr>
+
+{% if site.posts.size > 0 %}
+<table class="memo-list">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>DATE</th>
+      <th>TITLE</th>
+    </tr>
+  </thead>
+  <tbody>
+    {% for post in site.posts %}
+    <tr>
+      <td class="nowrap">{{ post.blog_id | default: post.memo_id | default: "--" }}</td>
+      <td class="nowrap">{{ post.date | date: "%Y-%m-%d" }}</td>
+      <td><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></td>
+    </tr>
+    {% endfor %}
+  </tbody>
+</table>
+{% else %}
+<p class="meta">No technical blogs published yet.</p>
+{% endif %}

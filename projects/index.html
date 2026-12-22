@@ -1,0 +1,16 @@
+---
+layout: default
+title: projects
+---
+<p class="meta no-print"><a href="{{ '/' | relative_url }}">&larr; [h] back to index</a></p>
+
+<h1>projects</h1>
+<p class="meta">All selected repositories and experiments ({{ site.data.projects.size }}).</p>
+
+<hr>
+
+<ul>
+  {% for project in site.data.projects %}
+  <li><a class="mono" href="{{ project.url }}">{{ project.name }}</a> <span class="mono">//</span> {{ project.claim }}</li>
+  {% endfor %}
+</ul>

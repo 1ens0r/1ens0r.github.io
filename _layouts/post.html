@@ -2,10 +2,11 @@
 layout: default
 ---
 <article>
-  <p class="meta no-print"><a href="{{ '/' | relative_url }}">&larr; [h] back to index</a></p>
+  <p class="meta no-print"><a href="{{ '/' | relative_url }}">&larr; [h] back to index</a> &middot; <a href="{{ '/blogs/' | relative_url }}">[b] all blogs</a></p>
 
+  {% assign post_id = page.blog_id | default: page.memo_id %}
   <p class="meta">
-    {%- if page.memo_id %}{{ page.memo_id }} &middot; {% endif -%}
+    {%- if post_id %}{{ post_id }} &middot; {% endif -%}
     <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y-%m-%d" }}</time>
     {%- if page.tags and page.tags.size > 0 %} &middot; tags: {{ page.tags | join: ", " }}{% endif -%}
   </p>
@@ -47,5 +48,5 @@ layout: default
     {% if page.next.url %}<a href="{{ page.next.url | relative_url }}">{{ page.next.title | escape }} &rarr;</a>{% endif %}
   </div>
   {% endif %}
-  <p class="meta no-print"><a href="{{ '/' | relative_url }}">&larr; [h] back to index</a></p>
+  <p class="meta no-print"><a href="{{ '/' | relative_url }}">&larr; [h] back to index</a> &middot; <a href="{{ '/blogs/' | relative_url }}">[b] all blogs</a></p>
 </article>

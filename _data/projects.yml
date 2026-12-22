@@ -1,0 +1,12 @@
+- name: picograd
+  url: https://github.com/1ens0r/picograd
+  claim: a tiny scalar-based autograd engine in pure Python (~110 lines)
+- name: picogpt
+  url: https://github.com/1ens0r/picogpt
+  claim: GPT-2 implementation and char-level baseline from scratch
+- name: papers
+  url: https://github.com/1ens0r/papers
+  claim: paper implementations and reproduction notes
+- name: doomscroll
+  url: https://github.com/1ens0r/doomscroll
+  claim: a self-evolving recommender engine designed to keep you scrolling
