@@ -1,1 +1,1 @@
-I'm Raghavapriyan Saravanapriyan (aka **1ens0r**), based in Chennai, IN. I work on LLMs, deep learning research, PyTorch/C++, and low-level systems — building things from scratch, reproducing papers, and writing up what worked and what broke.
+I'm a 19yo and i enjoy working on LLM pretraining, tokenizers, PyTorch/C++, and low-level systems. I love building things from scratch (even though ai has replaced most of the coding part, still its fun xD), reproducing papers, and writing up about what i feel most intrigued about :)

@@ -12,10 +12,10 @@ permalink: /colophon/
 - Typography: system monospace across the entire site (prose, headings, code, tables, navigation, and metadata).
 - Palette: light default (`#ffffff` background, `#111111` ink, `#0000ee` / `#551a8b` links) and dark (`#000000` background, `#e8e8e8` ink, `#7aa2ff` / `#c299ff` links), toggled via `[t]` with `localStorage` persistence.
 
-## minimal-js note
-
-The only JavaScript on the site is tiny inline snippets for single-key navigation shortcuts (`h`, `p`, `b`, `n`, `c`, `t`), a dark mode toggle, and a live IST clock on the index page (which falls back statically to `UTC+05:30` without JS). There are no frameworks, no external scripts, no analytics, no cookies, and no webfont downloads. Every page works without JS in text browsers (`lynx`, `w3m`), RSS readers, and `Ctrl+P` PDF prints.
 
 ## philosophy
 
-Styled after 1990s Unix, Bell Labs, and CERN technical memoranda rather than a portfolio site. Posts are written as an internal engineering logbook: lead with the artifact, measurement, or code, then document what worked, what broke, and any errata discovered later.
+i dont like cluttered and heavy websites. i like fast ones. i think this is fast.
+I lead with the artifact, measurement, or code, then document what worked, what broke, and any errata discovered later.
+
+its most important we as humans have fun doing what we love :)

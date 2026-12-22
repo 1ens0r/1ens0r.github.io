@@ -1,3 +1,3 @@
-- Allergic to 500-pound websites and client-side hydration for static text.
+- I am allergic to 500-pound websites and client-side hydration for static text.
 - 0 frameworks, 0 webfonts, 0 trackers (only tiny inline JS for `[h/p/b/n/c/t]` keyboard shortcuts, dark mode toggle, and the IST clock). Prints cleanly via `@media print`.
 - Built with plain Jekyll and one static CSS file ([colophon](/colophon/)).
