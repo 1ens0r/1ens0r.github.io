@@ -64,7 +64,7 @@ layout: default
 <h2>misc unsorted</h2>
 <ul>
   <li>Allergic to 500-pound websites and client-side hydration for static text.</li>
-  <li>0 frameworks, 0 webfonts, 0 trackers (only tiny inline JS for <code>[h/p/b/n/c]</code> keyboard shortcuts and the IST clock). Prints cleanly via <code>@media print</code>.</li>
+  <li>0 frameworks, 0 webfonts, 0 trackers (only tiny inline JS for <code>[h/p/b/n/c/t]</code> keyboard shortcuts, dark mode toggle, and the IST clock). Prints cleanly via <code>@media print</code>.</li>
   <li>Built with plain Jekyll and one static CSS file (<a href="{{ '/colophon/' | relative_url }}">colophon</a>).</li>
 </ul>
 
@@ -72,9 +72,8 @@ layout: default
 (function () {
   var el = document.getElementById("ist-clock");
   if (!el || typeof Intl === "undefined" || !Intl.DateTimeFormat) return;
-  var fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit", second: "2-digit", hourCycle: "h23" });
-  function tick() { el.textContent = fmt.format(new Date()) + " IST"; }
+  var fmt = new Intl.DateTimeFormat("en-GB", { timeZone: "Asia/Kolkata", hour: "2-digit", minute: "2-digit", hourCycle: "h23" });
+  function tick() { el.textContent = fmt.format(new Date()) + " IST"; setTimeout(tick, 60000 - (Date.now() % 60000) + 100); }
   tick();
-  setInterval(tick, 1000);
 })();
 </script>
