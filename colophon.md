@@ -15,7 +15,7 @@ permalink: /colophon/
 
 ## philosophy
 
-i dont like cluttered and heavy websites. i like fast ones. i think this is fast.
+i dont like cluttered and heavy websites. i like fast ones. i think this is fast :)
 I lead with the artifact, measurement, or code, then document what worked, what broke, and any errata discovered later.
 
 its most important we as humans have fun doing what we love :)
