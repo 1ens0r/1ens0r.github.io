@@ -9,7 +9,7 @@ permalink: /colophon/
 
 - Static site generator: Jekyll via GitHub Pages (`kramdown` + `jekyll-feed`).
 - Styling: one hand-written stylesheet (`assets/style.css`, ~65 lines), no Jekyll theme, no CSS preprocessor or framework.
-- Typography: system serif (`Georgia`) for prose and system monospace for code, tables, navigation, and metadata.
+- Typography: system monospace across the entire site (prose, headings, code, tables, navigation, and metadata).
 - Palette: `#ffffff` background, `#111111` ink, default browser hyperlink blue (`#0000ee`) and visited purple (`#551a8b`). Light mode only.
 
 ## minimal-js note

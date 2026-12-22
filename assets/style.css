@@ -7,21 +7,19 @@ body {
   padding: 2rem 1.25rem 4rem;
   background: #ffffff;
   color: #111111;
-  font: 1rem/1.65 Georgia, "Times New Roman", Times, serif;
+  font: 1rem/1.65 "JetBrains Mono", "Fira Code", ui-monospace, Menlo, Consolas, "Courier New", monospace;
 }
 
 a { color: #0000ee; text-decoration: underline; }
 a:visited { color: #551a8b; }
 
 h1, h2, h3 { line-height: 1.25; margin: 2rem 0 0.75rem; font-weight: 700; }
-h1 { font-size: 1.55rem; margin-top: 1.25rem; }
-h2 { font-size: 1.15rem; }
-h3 { font-size: 1.02rem; }
+h1 { font-size: 1.4rem; margin-top: 1.25rem; }
+h2 { font-size: 1.12rem; }
+h3 { font-size: 1rem; }
 hr { border: 0; border-top: 1px solid #cccccc; margin: 1.75rem 0; }
 
-nav, footer, code, pre, table, figcaption, .mono, .meta {
-  font-family: "JetBrains Mono", "Fira Code", ui-monospace, Menlo, Consolas, "Courier New", monospace;
-}
+code, pre { font-family: inherit; }
 
 nav { font-size: 0.875rem; line-height: 1.8; margin-bottom: 1.5rem; }
 nav a { margin-right: 1.25rem; white-space: nowrap; }
